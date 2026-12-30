@@ -10,7 +10,7 @@ I build imaging systems from the optical bench to the clinic. My work spans lase
 
 ## Research and invention
 
-Featured publsihed papers
+Featured published papers
 
 | Year | Publication |
 | --- | --- |
