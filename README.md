@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/reza-amjadian-medical-imaging) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=g_jbehAAAAAJ&hl=en) &nbsp; · &nbsp; [Featured projects](#featured-projects)
 
-I build imaging systems from the optical bench to the clinic. My work spans laser alignment, synchronized electronics, instrument control and image reconstruction. At **Northwestern University**, I’m developing a three-photon microscope with closed-loop adaptive optics for deep-tissue imaging.
+I build imaging systems from the optical bench to the clinic. My work spans laser alignment, synchronized electronics, instrument control and image reconstruction. At **Northwestern University**, I’m developing  a multimodal deep-tissue microscope combining three-photon fluorescence, THG, and quantitative phase imaging with closed-loop adaptive optics for deep-tissue imaging.
 
 **15+ peer-reviewed papers** &nbsp; · &nbsp; **3 first-author IEEE TMI papers** &nbsp; · &nbsp; **1 granted U.S. patent**
 
