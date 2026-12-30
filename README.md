@@ -10,7 +10,7 @@ I build imaging systems from the optical bench to the clinic. My work spans lase
 
 ## Research and invention
 
-My first-author papers in *IEEE Transactions on Medical Imaging* address two challenges in biomedical imaging. How can we resolve finer structures with photoacoustic microscopy? How can we identify anatomical landmarks while an ultrasound scan is underway?
+Featured publsihed papers
 
 | Year | Publication |
 | --- | --- |
