@@ -14,7 +14,7 @@ My first-author papers in *IEEE Transactions on Medical Imaging* address two cha
 
 | Year | Publication |
 | --- | --- |
-| 2026 | [Deep Learning–Based Real-Time Annotation of Periodontal Ultrasound with Clinical Indices](https://doi.org/10.1109/TMI.2026.3749512) · [DentScanNet code](https://github.com/MR-AMJAD/DentScanNet) |
+| 2026 | [Deep Learning–Based Real-Time Annotation of Periodontal Ultrasound with Clinical Indices](https://doi.org/10.1109/TMI.2026.3749512) 
 | 2022 | [Super-Resolution Photoacoustic Microscopy via Modified Phase Compounding](https://doi.org/10.1109/TMI.2022.3184711) |
 | 2021 | [Super-Resolution Photoacoustic Microscopy Using Structured-Illumination](https://doi.org/10.1109/TMI.2021.3073555) |
 
